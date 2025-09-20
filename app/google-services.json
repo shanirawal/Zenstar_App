@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "380283017230",
+    "project_id": "zenstar-cff85",
+    "storage_bucket": "zenstar-cff85.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:380283017230:android:eb6fc34bf9ed5708bbc45f",
+        "android_client_info": {
+          "package_name": "com.zenstar.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyARe8_PokrTbLfu6Y6VATrAU9N6cKPqh3U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

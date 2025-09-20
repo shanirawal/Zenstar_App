@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_space"
+    android:gravity="center">
+
+    <TextView
+        android:id="@+id/textViewTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="85dp"
+        android:fontFamily="serif"
+        android:text="Discover Your Cosmic Path with\nZenStar"
+        android:textColor="#FFFFFF"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textAlignment="center"
+        />
+
+    <TextView
+        android:id="@+id/textViewSubtitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/textViewTitle"
+        android:layout_marginHorizontal="32dp"
+        android:layout_marginTop="38dp"
+        android:gravity="center"
+        android:text="Step into a world where the stars speak your truth.\nZenStar blends ancient astrology with modern insight\nto guide you through life\'s questions — with clarity,\ncalm, and cosmic wisdom."
+        android:textColor="#AAAAAA"
+        android:textSize="14sp" />
+
+    <Button
+        android:id="@+id/buttonGetStarted"
+        android:layout_width="150dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/textViewSubtitle"
+        android:layout_alignEnd="@+id/textViewSubtitle"
+        android:layout_marginTop="77dp"
+        android:layout_marginEnd="87dp"
+        android:background="@drawable/button_rounded_purple"
+        android:elevation="4dp"
+        android:padding="12dp"
+        android:text="Get Started"
+        android:textColor="#FFFFFF" />
+
+</RelativeLayout>

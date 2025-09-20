@@ -1,0 +1,7 @@
+<resources>
+
+    <string name="app_name">ZenStar</string>
+    <string name="title_discover">Discover Your Cosmic Path with\nZenStar</string>
+    <string name="subtitle_welcome">Step into a world where the stars speak your truth.\nZenStar blends ancient astrology with modern insight\nto guide you through life\'s questions — with clarity,\ncalm, and cosmic wisdom.</string>
+    <string name="button_get_started">Get Started</string>
+</resources>
